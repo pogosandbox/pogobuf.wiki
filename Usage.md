@@ -1,8 +1,8 @@
 <img align="right" width="200" src="https://octodex.github.com/images/setuptocat.jpg" alt="Setuptocat">
-### Installation
+#### Installation
 `npm install pogobuf-vnext --save`
 
-##### Development version
+#### Development version
 `npm install git+https://github.com/pogosandbox/pogobuf.git`
 
 ### Basic Usage
