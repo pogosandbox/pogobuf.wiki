@@ -76,5 +76,6 @@ client.batchStart()
 ```
 
 <img src="https://octodex.github.com/images/inspectocat.jpg" width="200" align="left">
+
 ### Examples
 You can find more examples in the [examples](https://github.com/pogosandbox/pogobuf/tree/master/examples) directory.
